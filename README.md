@@ -13,7 +13,7 @@ cargo install --path crates/microd
 microd doctor                       # can this machine run cells?
 
 cd my-project
-microd run ./build.sh               # sees this project and nothing else
+microd run ./build.sh               # sees this project, none of your other files
 microd run --exclude .env make test # hide a file too
 microd sessions
 microd inspect <id>                 # the policy that was enforced
