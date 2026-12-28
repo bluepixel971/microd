@@ -1,0 +1,5 @@
+# microd
+
+```sh
+cargo run
+```
