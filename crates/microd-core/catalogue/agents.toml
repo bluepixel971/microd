@@ -1,0 +1,281 @@
+# Built-in agent catalogue.
+#
+# support: "starts"   - its binary has been started inside a cell (not yet a full task)
+#          "packaged" - the published package was looked up; not tried in a cell
+#          "listed"   - a target; nothing has been checked
+
+[[agent]]
+id = "claude"
+name = "Claude Code"
+vendor = "Anthropic"
+kind = "cli"
+binaries = ["claude"]
+support = "starts"
+package = "npm:@anthropic-ai/claude-code"
+checked = "2026-12-28"
+
+[[agent]]
+id = "codex"
+name = "Codex CLI"
+vendor = "OpenAI"
+kind = "cli"
+binaries = ["codex"]
+support = "starts"
+package = "npm:@openai/codex"
+checked = "2026-12-28"
+
+[[agent]]
+id = "cursor"
+name = "Cursor"
+vendor = "Anysphere"
+kind = "ide"
+binaries = ["cursor-agent"]
+support = "listed"
+note = "Only its command-line agent could run in a cell. The desktop editor would not be isolated."
+
+[[agent]]
+id = "kimi"
+name = "Kimi Code"
+vendor = "Moonshot AI"
+kind = "cli"
+binaries = ["kimi"]
+support = "packaged"
+package = "npm:@moonshot-ai/kimi-code"
+checked = "2026-12-28"
+note = "Replaces the archived Python package kimi-cli."
+
+[[agent]]
+id = "gemini"
+name = "Gemini CLI"
+vendor = "Google"
+kind = "cli"
+binaries = ["gemini"]
+support = "packaged"
+package = "npm:@google/gemini-cli"
+checked = "2026-12-28"
+
+[[agent]]
+id = "opencode"
+name = "OpenCode"
+vendor = "OpenCode"
+kind = "cli"
+binaries = ["opencode"]
+support = "packaged"
+package = "npm:opencode-ai"
+checked = "2026-12-28"
+
+[[agent]]
+id = "copilot"
+name = "GitHub Copilot CLI"
+vendor = "GitHub"
+kind = "cli"
+binaries = ["copilot"]
+support = "packaged"
+package = "npm:@github/copilot"
+checked = "2026-12-28"
+
+[[agent]]
+id = "qwen"
+name = "Qwen Code"
+vendor = "Alibaba"
+kind = "cli"
+binaries = ["qwen"]
+support = "packaged"
+package = "npm:@qwen-code/qwen-code"
+checked = "2026-12-28"
+
+[[agent]]
+id = "aider"
+name = "Aider"
+vendor = "Aider"
+kind = "cli"
+binaries = ["aider"]
+support = "packaged"
+package = "pypi:aider-chat"
+checked = "2026-12-28"
+
+[[agent]]
+id = "cline"
+name = "Cline"
+vendor = "Cline"
+kind = "ide"
+binaries = ["cline"]
+support = "packaged"
+package = "npm:cline"
+checked = "2026-12-28"
+note = "Covers the command-line version, not the editor extension."
+
+[[agent]]
+id = "kilo"
+name = "Kilo Code"
+vendor = "Kilo"
+kind = "ide"
+binaries = ["kilo", "kilocode"]
+support = "packaged"
+package = "npm:@kilocode/cli"
+checked = "2026-12-28"
+note = "Covers the command-line version, not the editor extension."
+
+[[agent]]
+id = "amp"
+name = "Amp"
+vendor = "Amp"
+kind = "cli"
+binaries = ["amp"]
+support = "packaged"
+package = "npm:@sourcegraph/amp"
+checked = "2026-12-28"
+
+[[agent]]
+id = "droid"
+name = "Factory Droid"
+vendor = "Factory"
+kind = "cli"
+binaries = ["droid"]
+support = "packaged"
+package = "npm:@factory/cli"
+checked = "2026-12-28"
+
+[[agent]]
+id = "grok"
+name = "Grok"
+vendor = "xAI"
+kind = "cli"
+binaries = ["grok"]
+support = "packaged"
+package = "npm:@xai-official/grok"
+checked = "2026-12-28"
+
+[[agent]]
+id = "vibe"
+name = "Mistral Vibe"
+vendor = "Mistral AI"
+kind = "cli"
+binaries = ["vibe"]
+support = "packaged"
+package = "pypi:mistral-vibe"
+checked = "2026-12-28"
+note = "The package was checked; its command name was not."
+
+[[agent]]
+id = "letta"
+name = "Letta Code"
+vendor = "Letta"
+kind = "cli"
+binaries = ["letta"]
+support = "packaged"
+package = "npm:@letta-ai/letta-code"
+checked = "2026-12-28"
+note = "Has its own memory, which stays in the agent's home and is separate from a microd brain."
+
+[[agent]]
+id = "continue"
+name = "Continue"
+vendor = "Continue"
+kind = "ide"
+binaries = ["cn"]
+support = "packaged"
+package = "npm:@continuedev/cli"
+checked = "2026-12-28"
+note = "Covers the command-line version, not the editor extension."
+
+[[agent]]
+id = "crush"
+name = "Crush"
+vendor = "Charm"
+kind = "cli"
+binaries = ["crush"]
+support = "packaged"
+package = "npm:@charmland/crush"
+checked = "2026-12-28"
+
+[[agent]]
+id = "codebuff"
+name = "Codebuff"
+vendor = "Codebuff"
+kind = "cli"
+binaries = ["codebuff"]
+support = "packaged"
+package = "npm:codebuff"
+checked = "2026-12-28"
+
+[[agent]]
+id = "iflow"
+name = "iFlow CLI"
+vendor = "iFlow"
+kind = "cli"
+binaries = ["iflow"]
+support = "packaged"
+package = "npm:@iflow-ai/iflow-cli"
+checked = "2026-12-28"
+
+[[agent]]
+id = "pi"
+name = "Pi Coding Agent"
+vendor = "Pi"
+kind = "cli"
+binaries = ["pi"]
+support = "listed"
+package = "npm:@earendil-works/pi-coding-agent"
+note = "Its old package names this one as its replacement; the new one was not checked."
+
+[[agent]]
+id = "goose"
+name = "Goose"
+vendor = "Block / AAIF"
+kind = "cli"
+binaries = ["goose"]
+support = "listed"
+
+[[agent]]
+id = "openhands"
+name = "OpenHands"
+vendor = "OpenHands"
+kind = "framework"
+binaries = ["openhands"]
+support = "listed"
+note = "Normally starts containers of its own, which a cell does not allow."
+
+[[agent]]
+id = "hermes"
+name = "Hermes Agent"
+vendor = "Nous Research"
+kind = "framework"
+binaries = ["hermes"]
+support = "listed"
+
+[[agent]]
+id = "kiro"
+name = "Kiro"
+vendor = "AWS"
+kind = "ide"
+binaries = ["kiro-cli"]
+support = "listed"
+note = "Only a command-line version could run in a cell."
+
+[[agent]]
+id = "roo"
+name = "Roo Code"
+vendor = "Roo"
+kind = "ide"
+binaries = []
+support = "listed"
+note = "An editor extension; no command-line version was checked."
+
+[[agent]]
+id = "windsurf"
+name = "Windsurf"
+vendor = "Windsurf"
+kind = "ide"
+binaries = []
+support = "listed"
+note = "A desktop editor. microd does not isolate desktop editors."
+
+[[agent]]
+id = "devin"
+name = "Devin"
+vendor = "Cognition"
+kind = "cloud"
+binaries = []
+support = "listed"
+note = "Runs on its vendor's machines, so microd cannot isolate it."

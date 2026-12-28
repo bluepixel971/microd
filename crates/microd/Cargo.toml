@@ -1,0 +1,21 @@
+[package]
+name = "microd"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+microd-core.workspace = true
+microd-policy.workspace = true
+microd-sandbox.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+libc = "0.2"
+tempfile = "3"

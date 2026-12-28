@@ -1,0 +1,87 @@
+# Model providers. A provider is not an agent, and changing it never changes
+# an agent's security identity. None can be reached yet: cells are offline.
+
+[[provider]]
+id = "anthropic"
+name = "Anthropic"
+models = "Claude"
+
+[[provider]]
+id = "openai"
+name = "OpenAI"
+models = "GPT, Codex"
+
+[[provider]]
+id = "google"
+name = "Google"
+models = "Gemini"
+
+[[provider]]
+id = "moonshot"
+name = "Moonshot AI"
+models = "Kimi"
+
+[[provider]]
+id = "zai"
+name = "Z.ai"
+models = "GLM"
+
+[[provider]]
+id = "alibaba"
+name = "Alibaba"
+models = "Qwen"
+
+[[provider]]
+id = "deepseek"
+name = "DeepSeek"
+models = "DeepSeek"
+
+[[provider]]
+id = "mistral"
+name = "Mistral AI"
+models = "Mistral"
+
+[[provider]]
+id = "xai"
+name = "xAI"
+models = "Grok"
+
+[[provider]]
+id = "meta"
+name = "Meta"
+models = "Llama"
+
+[[provider]]
+id = "microsoft"
+name = "Microsoft"
+models = "Phi"
+
+[[provider]]
+id = "nvidia"
+name = "NVIDIA"
+models = "Nemotron"
+
+[[provider]]
+id = "minimax"
+name = "MiniMax"
+models = "MiniMax"
+
+[[provider]]
+id = "nous"
+name = "Nous Research"
+models = "Hermes"
+
+[[provider]]
+id = "cohere"
+name = "Cohere"
+models = "Command"
+
+[[provider]]
+id = "bytedance"
+name = "ByteDance"
+models = "Seed"
+
+[[provider]]
+id = "local"
+name = "Local or self-hosted"
+models = "Any, through Ollama, vLLM or llama.cpp"
